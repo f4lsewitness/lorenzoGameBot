@@ -1,0 +1,28 @@
+# --- Datos de los contenedores (pesados, se regeneran) ---
+qdrant_storage/
+ollama_data/
+
+# --- Entornos virtuales de Python ---
+.venv/
+venv/
+entorno/
+entorno.venv/
+env/
+
+# --- Cache de Python ---
+__pycache__/
+*.pyc
+*.pyo
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+
+# --- Archivos del sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Secretos (NO subir el token) ---
+# Si separas tus secretos en un archivo aparte, ignoralo aqui:
+secrets.py
+.env
